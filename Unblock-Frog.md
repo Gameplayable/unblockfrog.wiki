@@ -1,7 +1,5 @@
 Welcome to the unblockfrog wiki!
 
-Unblock me,iq,free,woodoku,cube,studio,blockudoku,study,tetris,mind,kids games,brain,juegos gratis
-
 
 Frog Unblock® is a simple yet addictive puzzle game.
 
