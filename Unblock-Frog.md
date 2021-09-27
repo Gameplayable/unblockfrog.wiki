@@ -1,4 +1,4 @@
-Welcome to the unblockfrog wiki!
+![Unblock Frog](https://github.com/Gameplayable/unblockfrog/raw/main/4.png)Welcome to the unblockfrog wiki!
 
 
 Frog Unblock® is a simple yet addictive puzzle game.
